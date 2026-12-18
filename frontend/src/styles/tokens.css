@@ -1,0 +1,57 @@
+:root {
+  /* Core Palette: Charcoal + Coral + Warm White */
+  --color-bg: #FAF8F5;
+  --color-surface: #FFFFFF;
+  --color-surface-warm: #F3EFEA;
+  --color-surface-hover: #EFE9E1;
+
+  --color-charcoal: #1E2022;
+  --color-charcoal-light: #2D3135;
+  --color-charcoal-muted: #40454B;
+
+  --color-coral: #FF6B5B;
+  --color-coral-hover: #E85545;
+  --color-coral-active: #D94838;
+  --color-coral-tint: #FFF0EE;
+  --color-coral-border: #FFD4CF;
+
+  --color-text: #1E2022;
+  --color-text-muted: #5C6268;
+  --color-text-light: #8A9096;
+  --color-text-on-dark: #FAF8F5;
+
+  --color-border: #E6E1DA;
+  --color-border-strong: #D2CBC1;
+
+  /* Semantic Colors */
+  --color-success: #2A9D8F;
+  --color-success-bg: #E8F6F4;
+  --color-warning: #D98A1B;
+  --color-warning-bg: #FEF5E6;
+  --color-danger: #D64545;
+  --color-danger-bg: #FCECEC;
+  --color-info: #3A7CA5;
+  --color-info-bg: #EAF3F8;
+
+  /* Typography */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'Plus Jakarta Sans', 'Inter', sans-serif;
+
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px rgba(30, 32, 34, 0.05);
+  --shadow-sm: 0 2px 8px rgba(30, 32, 34, 0.06);
+  --shadow-md: 0 8px 24px rgba(30, 32, 34, 0.08);
+  --shadow-lg: 0 16px 40px rgba(30, 32, 34, 0.14);
+
+  /* Layout */
+  --navbar-height: 68px;
+  --container-max: 1280px;
+  --transition: 0.18s ease;
+}
