@@ -20,6 +20,8 @@ __pycache__/
 htmlcov/
 *.db
 *.sqlite3
+backend/tests
+backend/.env.example
 
 # User-uploaded event banners
 backend/uploads/*
